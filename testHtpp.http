@@ -1,0 +1,11 @@
+### 测试新增接口
+POST http://localhost:8080/user
+Content-Type: application/json
+
+{
+  "UserName": "lisi2",
+  "password": "654321",
+  "email": "lisi@example.com"
+}
+
+###
